@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f9f5" />
+    <meta name="description" content="A personal portfolio of two Roblox games and a research project." />
+    <title>Your Name — Projects &amp; Research</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="content.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header container">
+      <a class="wordmark" href="#top" aria-label="Portfolio home">
+        <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span data-name>Your Name</span><span class="wordmark-dot">.</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero container" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> A personal portfolio</p>
+          <h1 id="hero-title">Making things.<br /><em>Asking questions.</em></h1>
+          <p class="hero-introduction">Hi, I’m <span data-name>Your Name</span>.</p>
+          <p class="hero-description" id="introduction">I build games on Roblox and explore questions through research. Here’s a closer look at my projects and what I learn along the way.</p>
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/exploration.svg" alt="" width="440" height="400" />
+          <p>A place for ideas to take shape.</p>
+        </div>
+        <div class="hero-footnote">
+          <span>Game development <span class="separator">/</span> Research</span>
+          <span>Always learning <span class="small-spark" aria-hidden="true">✳</span></span>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section container" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-index">01 / Selected work</p>
+            <h2 id="projects-title">From curiosity to creation.</h2>
+          </div>
+          <p class="section-description">Two games. One research project.<br />Different ways to explore an idea.</p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <noscript>
+          <div class="no-script-projects">
+            <h3>Roblox game 01</h3><p>Project title, screenshots, and details coming soon.</p>
+            <h3>Roblox game 02</h3><p>Project title, screenshots, and details coming soon.</p>
+            <h3>Research project</h3><p>Research question, methods, and findings coming soon.</p>
+            <p>Enable JavaScript to view the interactive project outlines.</p>
+          </div>
+        </noscript>
+        <p class="work-note"><span aria-hidden="true">↳</span> A work in progress. More of the story coming soon.</p>
+      </section>
+
+      <section id="about" class="about-section container" aria-labelledby="about-title">
+        <div class="about-heading">
+          <p class="eyebrow section-index">02 / Behind the work</p>
+          <h2 id="about-title">A little<br /><em>about me.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead" id="about-lead">A space for your story, beyond the projects.</p>
+          <p id="about-description">Add a short introduction about yourself, what sparked your interest in game development and research, and what you hope to explore at university.</p>
+          <div class="interest-list" id="interests" aria-label="Interests">
+            <span>Game development</span><span>Research</span><span>Creative problem-solving</span>
+          </div>
+          <p class="about-note" id="about-note">Your background, interests, and next chapter — in your own words.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section container" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow section-index">03 / Keep in touch</p>
+          <h2 id="contact-title">Let’s start a conversation<span>.</span></h2>
+          <p id="contact-description">For questions about my projects, research, or university application.</p>
+        </div>
+        <div class="contact-actions" id="contact-actions">
+          <p class="contact-placeholder">Contact details coming soon <span aria-hidden="true">↗</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p>© <span id="year">2026</span> <span data-name>Your Name</span></p>
+      <p>Built with curiosity. A little at a time.</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <p class="eyebrow" id="dialog-category"></p>
+        <button class="close-button" id="close-dialog" type="button" aria-label="Close project details" autofocus>✕</button>
+      </div>
+      <div class="dialog-content">
+        <p class="dialog-status" id="dialog-status">Project details coming soon</p>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-summary" id="dialog-summary"></p>
+        <dl class="project-meta" id="dialog-meta"></dl>
+        <div class="project-details" id="dialog-details"></div>
+        <div class="dialog-links" id="dialog-links"></div>
+      </div>
+    </dialog>
+  </body>
+</html>
