@@ -1,5 +1,7 @@
 # Personal portfolio
 
+All projects I made throughout my life
+
 A simple portfolio for a university application, with two Roblox games and one research project. It includes a responsive layout, project detail dialogs, an introduction, an about section, and optional contact links.
 
 This is a ready-to-customize base. The project names, illustrations, and descriptions are placeholders. No achievements, metrics, or research findings have been invented.
